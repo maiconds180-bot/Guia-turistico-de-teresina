@@ -1,0 +1,10 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap');
+body { margin: 0; background-color: #fff8f0; color: #4b3027; font-family: 'Roboto Slab', Georgia, serif; font-size: 16px; line-height: 1.65; }
+header { background: linear-gradient(90deg, #8d3f24, #c16a39); color: white; padding: 25px; text-align: center; }
+nav { background-color: #5b2d20; text-align: center; padding: 12px; } nav a { color: white; margin: 8px; }
+main { width: 90%; margin: 25px auto; } h1,h2,h3 { color: #8d3f24; } h2 { border-bottom: 2px solid #c99b58; }
+.card { background: #fff; border: 1px solid #e2c8ad; padding: 14px; margin: 15px 0; } .destaque { background: #f7e2ca; padding: 14px; }
+table { width: 100%; border-collapse: collapse; margin: 20px 0; } th,td { border: 1px solid #8d3f24; padding: 10px; text-align: center; } th { background: #8d3f24; color: white; }
+tr:nth-child(even) { background: #f7e2ca; } footer { text-align: center; background: #5b2d20; color: white; padding: 18px; }
+img { max-width: 100%; height: auto; } .foto { width: 70%; display: block; margin: 12px auto; } nav a:hover { background: #e8bb78; color: #5b2d20; }

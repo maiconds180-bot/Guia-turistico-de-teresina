@@ -1,0 +1,25 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+body { margin: 0; background-color: #f5f3eb; color: #24363a; font-family: Nunito, Arial, sans-serif; font-size: 16px; line-height: 1.7; }
+
+header { color: white; background: linear-gradient(90deg, #155e63, #2c8790); padding: 25px; text-align: center; }
+header h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 2rem; }
+nav { background-color: #123f46; text-align: center; padding: 12px; }
+nav a { color: white; text-decoration: none; font-weight: bold; margin: 8px; padding: 6px; }
+nav a:hover, nav a:focus { background-color: #f2c879; color: #123f46; }
+nav a:active { color: #ffdd87; }
+a:link { color: #176b72; } a:visited { color: #654b7a; } a:focus { outline: 2px solid orange; } a:hover { text-decoration: underline; } a:active { color: #b34732; }
+main { width: 90%; margin: 25px auto; }
+h2, h3 { color: #00008B; } h2 { border-bottom: 2px solid #e2b765; padding-bottom: 5px; }
+h1 {color: #ADD8E6; }
+p { text-align: justify; } .centralizado { text-align: center; } .destaque { background-color: #e4f0ec; padding: 14px; border-left: 5px solid #2c8790; }
+.card { background-color: white; padding: 14px; margin: 15px 0; border: 1px solid #d5ded9; } .pequeno { font-size: 0.9rem; }
+img { max-width: 100%; height: auto; } .foto { width: 70%; height: auto; display: block; margin: 12px auto; } .miniatura { width: 120px; height: auto; }
+table { width: 100%; border: 2px solid #155e63; border-collapse: collapse; margin: 20px 0; }
+th, td { border: 1px solid #66787b; padding: 10px; text-align: center; vertical-align: middle; }
+th { background-color: #155e63; color: white; } tr:nth-child(even) { background-color: #e6efed; } tr:nth-child(odd) { background-color: white; }
+.tabela-separada { border-collapse: separate; border-spacing: 5px; }
+.lista-imagem { list-style-image: url('imagens/marker.svg'); }
+footer { text-align: center; background-color: #123f46; color: white; padding: 18px; }
+footer a { color: white; } .topo { text-align: right; } .banner { background-image: url('imagens/rio.png'); background-repeat: no-repeat; background-position: center; background-attachment: fixed; background-size: cover; padding: 30px; color: white; text-shadow: 1px 1px 3px #222; }
+#introducao { padding: 18px; } .aviso { color: #8b3e27; font-weight: bold; } .externo { font-style: italic; } .titulo-menor { font-size: 1.2rem; }
